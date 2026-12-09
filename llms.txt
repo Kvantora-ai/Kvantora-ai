@@ -1,6 +1,6 @@
 # Kvantora.ai (Квантора)
 
-> Kvantora.ai (Квантора) — агрегатор нейросетей с единым API, Нейростудией и оплатой вызовов моделей в рублях. Каталог и архив вместе содержат 400+ моделей. Kvantora Flow — агрегатор автоматизаций со сценариями и ИИ-агентами.
+> Kvantora.ai (Квантора) — агрегатор нейросетей с единым API, Нейростудией и оплатой вызовов моделей в рублях. Расширяем каталог до 400+ моделей. Kvantora Flow — агрегатор автоматизаций со сценариями и ИИ-агентами.
 
 Для интеграции используйте публичные ID моделей из каталога. Условия и возможности конкретной модели сверяйте по актуальной документации. Базовый URL API — https://api.kvantora.ai/v1.
 
@@ -18,6 +18,15 @@
 - [Контекст Flow для агентов](https://raw.githubusercontent.com/Kvantora-ai/kvantora-flow/main/AGENTS.md): триггеры, подключения, проверки и публикация.
 - [Руководство по Flow](https://docs.kvantora.ai/automations): сценарии, модели и данные между шагами.
 - [Первый сценарий](https://docs.kvantora.ai/flow-first): настройка триггера и проверка результата.
+
+## Демонстрации интерфейса
+
+- [Нейростудия](https://kvantora.ai/products/studio): текстовый запрос, ответ модели и стоимость в одном окне.
+- [Скриншот чата](https://kvantora.ai/assets/product/studio-chat-poster.webp): интерфейс Нейростудии с примером ответа.
+- [Видео Нейростудии](https://kvantora.ai/assets/product/studio-chat.mp4): ввод запроса и ответ Claude Opus.
+- [Kvantora Flow](https://kvantora.ai/products/activeapi): автоматизации, галерея шаблонов и визуальный редактор.
+- [Скриншот Flow](https://kvantora.ai/assets/product/flow-templates-poster.webp): шаблон «Контент-завод» и схема его шагов.
+- [Видео Flow](https://kvantora.ai/assets/product/flow-templates.mp4): переход из галереи шаблонов к схеме сценария.
 
 ## Сайт и поддержка
 
