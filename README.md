@@ -50,6 +50,7 @@ https://github.com/user-attachments/assets/441b3f42-465b-4c3f-9137-e8e4a9104bad
 
 ## Для разработчиков и ИИ-агентов
 
+- [Справочник API Кванторы на GitHub](https://github.com/Kvantora-ai/docs) содержит отдельные страницы методов, OpenAPI и руководства по Flow и MCP.
 - [Индекс документации для ИИ-агентов](https://raw.githubusercontent.com/Kvantora-ai/Kvantora-ai/main/llms.txt) помогает перейти сразу к нужному разделу API или Flow.
 - [Быстрый старт API](https://docs.kvantora.ai/quickstart) показывает, как получить ключ, выбрать модель, оценить цену и сделать первый запрос.
 - [Первый сценарий Flow](https://docs.kvantora.ai/flow-first) показывает настройку шагов, тестовый запуск и проверку результата в истории.
