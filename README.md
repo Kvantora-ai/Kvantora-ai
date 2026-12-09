@@ -1,6 +1,6 @@
 # Kvantora.ai (Квантора)
 
-Квантора — агрегатор нейросетей и автоматизаций. В каталоге и архиве Kvantora.ai — 400+ моделей. Доступность конкретной модели смотрите в [актуальном каталоге](https://kvantora.ai/models). Вызывайте модели через единый API, работайте с ними в браузере или добавляйте их в сценарии. Вызовы моделей оплачиваются из общего баланса в рублях.
+Квантора — агрегатор нейросетей и автоматизаций. Расширяем каталог до 400+ моделей. Доступность конкретной модели смотрите в [актуальном каталоге](https://kvantora.ai/models). Вызывайте модели через единый API, работайте с ними в браузере или добавляйте их в сценарии. Вызовы моделей оплачиваются из общего баланса в рублях.
 
 [Сайт](https://kvantora.ai/) · [Кабинет](https://app.kvantora.ai/) · [Документация](https://docs.kvantora.ai/) · [Поддержка](https://kvantora.ai/contacts)
 
@@ -12,6 +12,34 @@
 | Выбрать модель по задаче, цене и возможностям | [Каталог моделей](https://kvantora.ai/models), публичные ID и условия использования |
 | Попробовать модель без кода | [Нейростудия в кабинете](https://app.kvantora.ai/) |
 | Связать почту, CRM, таблицы и другие сервисы | [Kvantora Flow](https://github.com/Kvantora-ai/kvantora-flow), сценарии и ИИ-агенты |
+
+## Нейростудия и Kvantora Flow в работе
+
+### Нейростудия
+
+![Интерфейс Нейростудии с ответом Claude Opus и стоимостью запроса в рублях](https://kvantora.ai/assets/product/studio-chat-poster.webp)
+
+Запрос, ответ модели и стоимость выполнения видны в одном окне. [О Нейростудии](https://kvantora.ai/products/studio)
+
+<details>
+<summary>Видео Нейростудии · 17 секунд</summary>
+
+https://github.com/user-attachments/assets/dc03d06c-0d99-4956-82d0-d8c8c15eacc1
+
+</details>
+
+### Kvantora Flow
+
+![Галерея шаблонов Kvantora Flow и схема сценария Контент-завод](https://kvantora.ai/assets/product/flow-templates-poster.webp)
+
+В галерее можно открыть шаблон, изучить его шаги и посмотреть, какие сервисы подключаются. [О Kvantora Flow](https://kvantora.ai/products/activeapi)
+
+<details>
+<summary>Видео Kvantora Flow · 26 секунд</summary>
+
+https://github.com/user-attachments/assets/441b3f42-465b-4c3f-9137-e8e4a9104bad
+
+</details>
 
 ## Для разработчиков и ИИ-агентов
 
