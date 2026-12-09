@@ -6,6 +6,7 @@
 
 ## Модели и API
 
+- [Справочник Kvantora на GitHub](https://github.com/Kvantora-ai/docs): отдельные файлы по операциям API, навигация, OpenAPI и руководства Flow.
 - [Kvantora API на GitHub](https://github.com/Kvantora-ai/kvantora-api): инструкции для подключения и ссылки на API.
 - [Контекст API для агентов](https://raw.githubusercontent.com/Kvantora-ai/kvantora-api/main/AGENTS.md): выбор модели, авторизация, стоимость и обработка ошибок.
 - [Каталог моделей](https://kvantora.ai/models): модели, цены в рублях и публичные ID.
