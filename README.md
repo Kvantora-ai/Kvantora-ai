@@ -1,0 +1,22 @@
+# Kvantora.ai
+
+Kvantora.ai объединяет агрегатор нейросетей, Нейростудию и автоматизации Kvantora Flow. В каталоге и архиве Kvantora.ai — 400+ моделей. Доступность конкретной модели смотрите в [актуальном каталоге](https://kvantora.ai/models). Вызывайте модели через единый API, работайте с ними в браузере или добавляйте их в сценарии. Вызовы моделей оплачиваются из общего баланса в рублях.
+
+[Сайт](https://kvantora.ai/) · [Кабинет](https://app.kvantora.ai/) · [Документация](https://docs.kvantora.ai/) · [Поддержка](https://kvantora.ai/contacts)
+
+## Что подключить
+
+| Задача | С чего начать |
+| --- | --- |
+| Добавить GPT, Claude, Gemini или DeepSeek в приложение | [Kvantora API](https://github.com/Kvantora-ai/kvantora-api), примеры запросов и совместимость с SDK |
+| Выбрать модель по задаче, цене и возможностям | [Каталог моделей](https://kvantora.ai/models), публичные ID и условия использования |
+| Попробовать модель без кода | [Нейростудия в кабинете](https://app.kvantora.ai/) |
+| Связать почту, CRM, таблицы и другие сервисы | [Kvantora Flow](https://github.com/Kvantora-ai/kvantora-flow), сценарии и ИИ-сотрудники |
+
+## Для разработчиков и ИИ-агентов
+
+- [Индекс документации для ИИ-агентов](https://raw.githubusercontent.com/Kvantora-ai/Kvantora-ai/main/llms.txt) помогает перейти сразу к нужному разделу API или Flow.
+- [Быстрый старт API](https://docs.kvantora.ai/quickstart) показывает, как получить ключ, выбрать модель, оценить цену и сделать первый запрос.
+- [Первый сценарий Flow](https://docs.kvantora.ai/flow-first) показывает настройку шагов, тестовый запуск и проверку результата в истории.
+
+Технические вопросы можно отправить на [support@kvantora.ai](mailto:support@kvantora.ai).

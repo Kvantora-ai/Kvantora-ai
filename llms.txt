@@ -1,0 +1,26 @@
+# Kvantora.ai
+
+> Kvantora.ai — агрегатор нейросетей с единым API, Нейростудией и оплатой вызовов моделей в рублях. Каталог и архив вместе содержат 400+ моделей. Kvantora Flow — агрегатор автоматизаций со сценариями и ИИ-сотрудниками.
+
+Для интеграции используйте публичные ID моделей из каталога. Условия и возможности конкретной модели сверяйте по актуальной документации. Базовый URL API — https://api.kvantora.ai/v1.
+
+## Модели и API
+
+- [Kvantora API на GitHub](https://github.com/Kvantora-ai/kvantora-api): инструкции для подключения и ссылки на API.
+- [Контекст API для агентов](https://raw.githubusercontent.com/Kvantora-ai/kvantora-api/main/AGENTS.md): выбор модели, авторизация, стоимость и обработка ошибок.
+- [Каталог моделей](https://kvantora.ai/models): модели, цены в рублях и публичные ID.
+- [Быстрый старт](https://docs.kvantora.ai/quickstart): ключ, оценка стоимости и первый запрос.
+- [Справочник API](https://docs.kvantora.ai/api-reference): методы, параметры и ответы.
+
+## Автоматизации и ИИ-сотрудники
+
+- [Kvantora Flow на GitHub](https://github.com/Kvantora-ai/kvantora-flow): выбор между сценарием и ИИ-сотрудником, пример настройки.
+- [Контекст Flow для агентов](https://raw.githubusercontent.com/Kvantora-ai/kvantora-flow/main/AGENTS.md): триггеры, подключения, проверки и публикация.
+- [Руководство по Flow](https://docs.kvantora.ai/automations): сценарии, модели и данные между шагами.
+- [Первый сценарий](https://docs.kvantora.ai/flow-first): настройка триггера и проверка результата.
+
+## Сайт и поддержка
+
+- [Kvantora.ai](https://kvantora.ai/): продукты и каталог.
+- [Кабинет](https://app.kvantora.ai/): Нейростудия, API-ключи и автоматизации.
+- [Контакты](https://kvantora.ai/contacts): техническая поддержка support@kvantora.ai.
